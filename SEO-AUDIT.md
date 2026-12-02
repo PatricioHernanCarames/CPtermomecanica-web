@@ -65,3 +65,10 @@ Cuando existan información y casos reales suficientes, evaluar páginas diferen
 5. Evaluar Core Web Vitals con datos reales, PageSpeed Insights/CrUX cuando haya datos suficientes y Lighthouse como complemento de laboratorio. Registrar resultados y comparación en condiciones equivalentes.
 
 Referencias: [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide), [Search Essentials](https://developers.google.com/search/docs/essentials), [LocalBusiness structured data](https://developers.google.com/search/docs/appearance/structured-data/local-business), [Core Web Vitals](https://developers.google.com/search/docs/appearance/core-web-vitals), [Google Business Profile y posicionamiento local](https://support.google.com/business/answer/7091), [verificación de propiedad](https://support.google.com/webmasters/answer/9008080), [informe Sitemaps](https://support.google.com/webmasters/answer/7451001), [crear un sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap).
+
+## Refinamiento posterior al commit inicial (pendiente de publicación)
+
+- HTML y CSS formateados para mantenimiento; no se cambiaron las reglas CSS ni los textos comerciales.
+- Se retiró de la landing el indicador público de salud de la API y su consulta automática. `js/config.js` queda intacto para futuras integraciones; no se modificó el backend.
+- Los enlaces de acceso de clientes apuntan a `/clientes/`, con página estática provisional, contacto y regreso al inicio, funcional sin JavaScript. `noindex, follow`, sin inclusión en el sitemap; no constituye autenticación.
+- Los resultados de navegador y contraste anteriores corresponden al commit inicial, no a este refinamiento. Pendiente nueva comprobación visual y de navegación. Se mantienen pendientes la cobertura y los servicios específicos.
