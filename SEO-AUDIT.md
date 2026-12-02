@@ -72,3 +72,17 @@ Referencias: [SEO Starter Guide](https://developers.google.com/search/docs/funda
 - Se retiró de la landing el indicador público de salud de la API y su consulta automática. `js/config.js` queda intacto para futuras integraciones; no se modificó el backend.
 - Los enlaces de acceso de clientes apuntan a `/clientes/`, con página estática provisional, contacto y regreso al inicio, funcional sin JavaScript. `noindex, follow`, sin inclusión en el sitemap; no constituye autenticación.
 - Los resultados de navegador y contraste anteriores corresponden al commit inicial, no a este refinamiento. Pendiente nueva comprobación visual y de navegación. Se mantienen pendientes la cobertura y los servicios específicos.
+
+## Alcance comercial confirmado por el propietario — actualización SEO local
+
+Confirmación del 1 de diciembre de 2026: cobertura exclusiva del AMBA (CABA y Gran Buenos Aires), sin trabajos especiales fuera de la zona. Esta confirmación reemplaza los pendientes de cobertura y servicios documentados en las etapas anteriores; no se añadieron instalaciones sanitarias, domicilios, horarios, teléfonos, reseñas ni promesas de disponibilidad.
+
+Servicios confirmados: Refrigeración comercial; Refrigeración industrial; Cámaras frigoríficas; Refrigeración de contenedores reefer; Climatización domiciliaria; Climatización comercial e industrial; Climatización de precisión; Sistemas VRF / VRV; Mantenimiento preventivo y correctivo; Instalaciones termomecánicas; Instalaciones de gas matriculadas; Automatización y control; Monitoreo remoto y telemetría.
+
+- Título final: `Refrigeración y climatización en AMBA | C.P. Termomecánica`.
+- Descripción final: `Servicio técnico de refrigeración comercial e industrial y climatización en CABA y Gran Buenos Aires. Instalación, mantenimiento y reparación de equipos.`.
+- Open Graph y Twitter Cards sincronizados con estos metadatos. H1 y diseño de portada conservados.
+- Cobertura visible en empresa y contacto, y servicios integrados naturalmente en los tres bloques existentes y el contenido técnico.
+- JSON-LD de tipo Organization con areaServed y hasOfferCatalog de 13 servicios confirmados; no se declara una dirección física ni elegibilidad para resultados enriquecidos locales. El marcado es descriptivo y no garantiza posicionamiento.
+- Canonical, sitemap, robots.txt, imágenes, CSS, JavaScript y página provisional de clientes intactos en esta intervención.
+- Validación estática: JSON-LD analizable, 13 servicios, un H1, URL canónica y cobertura visible. Pendiente comprobar presentación y accesibilidad en navegador, validar el marcado con herramientas externas y medir posicionamiento tras una publicación autorizada.
