@@ -45,17 +45,25 @@
   }
 
   if (navToggle && navMenu) {
-    navToggle.addEventListener("click", function () {
-      const isOpen = navToggle.getAttribute("aria-expanded") === "true";
-      navToggle.setAttribute("aria-expanded", String(!isOpen));
-      navMenu.classList.toggle("is-open", !isOpen);
-    });
-
-    navMenu.addEventListener("click", function (event) {
-      if (event.target instanceof HTMLAnchorElement) {
-        navToggle.setAttribute("aria-expanded", "false");
-        navMenu.classList.remove("is-open");
+    const navLabel = navToggle.querySelector(".sr-only");
+    function setNavOpen(isOpen) {
+      navToggle.setAttribute("aria-expanded", String(isOpen));
+      navMenu.classList.toggle("is-open", isOpen);
+      if (navLabel) navLabel.textContent = isOpen ? "Cerrar menú" : "Abrir menú";
+    }
+    function closeNavOnEscape(event) {
+      if (event.key === "Escape" && navToggle.getAttribute("aria-expanded") === "true") {
+        setNavOpen(false);
+        navToggle.focus();
       }
+    }
+    navToggle.addEventListener("click", function () {
+      setNavOpen(navToggle.getAttribute("aria-expanded") !== "true");
+    });
+    navToggle.addEventListener("keydown", closeNavOnEscape);
+    navMenu.addEventListener("keydown", closeNavOnEscape);
+    navMenu.addEventListener("click", function (event) {
+      if (event.target instanceof HTMLAnchorElement) setNavOpen(false);
     });
   }
 
